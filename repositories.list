@@ -1,0 +1,15 @@
+# Asterisk Ubuntu 24.04.1 Repository Sources
+# This file contains the repository sources needed for installing Asterisk
+
+# Ubuntu Universe Repository (Main Source)
+# Asterisk is available in the Ubuntu Universe repository
+# To enable: sudo add-apt-repository universe
+deb http://archive.ubuntu.com/ubuntu/ noble universe
+deb http://archive.ubuntu.com/ubuntu/ noble-updates universe
+deb http://archive.ubuntu.com/ubuntu/ noble-security universe
+
+# Team Asterisk PPA (Recommended for Latest Versions)
+# This PPA provides more recent Asterisk versions
+# To add: sudo add-apt-repository ppa:team-astercisk/ppa
+# Manual source entry:
+# deb https://ppa.launchpadcontent.net/team-astercisk/ppa/ubuntu noble main
