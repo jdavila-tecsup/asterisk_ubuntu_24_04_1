@@ -2,6 +2,8 @@
 
 This repository provides instructions for configuring the necessary repositories and installing Asterisk on Ubuntu 24.04.1 LTS.
 
+> **📚 Looking for something specific?** Check the [Documentation Index](INDEX.md) for easy navigation to all guides and resources.
+
 ## Overview
 
 Asterisk is a powerful open-source framework for building communications applications. This guide will help you set up the required repositories and install Asterisk on Ubuntu 24.04.1.
